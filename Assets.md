@@ -1,5 +1,5 @@
-</br>
-Grid images <br />
+<br/>
+Grid images <br/>
 Battleship images <br />
 Swinburne Splash Screen image and sound <br />
 Missile firing sound <br />
