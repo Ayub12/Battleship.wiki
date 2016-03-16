@@ -1,7 +1,7 @@
 Welcome to the Battleship wiki!
 
 
-group members are:
+The group members are:
 <br/>
 Ayub<br/>
 Shane<br/>
