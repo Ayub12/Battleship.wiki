@@ -1,8 +1,8 @@
 </br>
-Grid images </b>
-Battleship images </b>
-Swinburne Splash Screen image and sound </br>
-Missile firing sound </br>
+Grid images <br />
+Battleship images <br />
+Swinburne Splash Screen image and sound <br />
+Missile firing sound <br />
 Explosion sound </br>
 Water splash </br>
 Ship sinking </br>
