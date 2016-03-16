@@ -1,8 +1,10 @@
 Welcome to the Battleship wiki!
 
 
-Ayub
-Kevin
-Clayton
-Shane
-Zaid
+group members are:
+<br/>
+Ayub<br/>
+Shane<br/>
+Kevin<br/>
+Clayton<br/>
+Zaid<br/>
