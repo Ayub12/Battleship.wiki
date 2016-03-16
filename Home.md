@@ -34,7 +34,7 @@ Zaid - User Interface<br/>
 **Flowchart -**
 ![](http://puu.sh/nI41I/e5bbcec840.png)
 
-<h5>5. Gameplay </h5>
+<h3> 5. Gameplay </h3> 
 The game is played on four grids two for each player. The grids are 10x10 squares. <br/> 
 The player arranges his/her ships and the shots by the opponent on one grid and records <br/> 
 his/her shots on the other gird. The game takes place in a series of rounds. The ships cannot <br/> overlap.
