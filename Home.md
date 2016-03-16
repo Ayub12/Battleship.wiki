@@ -16,3 +16,7 @@ Shane - Game screens and flow<br/>
 Kevin - Overview of the gameplay<br/>
 Clayton - Assets<br/>
 Zaid - User Interface<br/>
+
+
+<h2>3. Gamescreens and flow </h2>
+![](http://puu.sh/nI41I/e5bbcec840.png)
