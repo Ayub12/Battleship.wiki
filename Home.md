@@ -40,5 +40,5 @@ The player arranges his/her ships and the shots by the opponent on one grid and 
 his/her shots on the other gird. The game takes place in a series of rounds. The ships cannot <br/> overlap.
 Players take turns to announce a target in the opponent's grid which is to be shot at.<br/> 
 If a player misses he marks his grid with a white peg. If it’s a hit they mark their grid with a red peg<br/> 
-and if your own ship is hit you also mark it with a red peg. When all of the squares of a ship have been hit, <br/> 
+and if your own ship is hit you also mark it with a red peg. When all of the squares of a ship have <br/> been hit, 
 the ship is sunk. If all of a player's ships have been sunk, the game is over and their opponent wins.
