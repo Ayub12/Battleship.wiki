@@ -19,16 +19,16 @@ Zaid - User Interface<br/>
 
 
 <h2>3. Gamescreens and flow </h2>
-**Start Screen -**
+**Start Screen -** <br />
 ![](http://puu.sh/nI4LZ/359bdffc0b.png)
 
-**Main menu -**
+**Main menu -** <br />
 ![](http://puu.sh/nI4Qd/1b2aeaed9d.png)
 
-**Game screen -**
+**Game screen -** <br />
 ![](http://puu.sh/nI4Tv/0178b2ebd2.png)
 
-**End game -**
+**End game -** <br />
 ![](http://puu.sh/nI4Yh/72129f2899.png)
 
 **Flowchart -**
