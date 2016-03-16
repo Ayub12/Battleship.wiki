@@ -10,8 +10,9 @@ Clayton<br/>
 Zaid<br/>
 
 The Task allocations for Pass Task 3.1 are as follows:
-Ayub - Gameplay
-Shane - Game screens and flow
-Kevin - Overview of the gameplay
-Clayton - Assets
-Zaid - User Interface
+<br/>
+Ayub - Gameplay<br/>
+Shane - Game screens and flow<br/>
+Kevin - Overview of the gameplay<br/>
+Clayton - Assets<br/>
+Zaid - User Interface<br/>
