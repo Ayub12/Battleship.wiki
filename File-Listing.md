@@ -13,5 +13,3 @@ _run.sh_: This runs the game.<br/>
   This folder contains all the coding files for the battleship game<br/>
  **tmp**<br/>
   This folder is empty<br/>
- **battleship**<br/>
-  This folder is empty
