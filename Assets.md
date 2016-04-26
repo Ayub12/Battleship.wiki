@@ -1,4 +1,6 @@
 Assets needed for the game:
+
+
 <br/>
 Grid images <br/>
 Battleship images <br />
